@@ -1,4 +1,4 @@
-import{g}from"./index-Bnnl0OKA.js";function x(){return`
+import{g}from"./index-BPo02Iz5.js";function x(){return`
     @page { size: A4; margin: 18mm 15mm }
     * { box-sizing: border-box; }
     body {
