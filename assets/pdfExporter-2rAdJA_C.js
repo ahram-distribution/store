@@ -1,4 +1,4 @@
-import{g}from"./index-DHx62-Cy.js";function x(){return`
+import{g}from"./index-BmAP6imq.js";function x(){return`
     @page { size: A4; margin: 18mm 15mm }
     * { box-sizing: border-box; }
     body {
