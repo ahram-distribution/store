@@ -1,20 +1,16 @@
 {
-  "build_id": "aff8604665c86e52f6d2f958610384cfefc88a96",
-  "commit_hash": "aff8604665c86e52f6d2f958610384cfefc88a96",
-  "build_date": "2026-12-30T09:53:41.020Z",
+  "build_id": "062017f990bfa32aaf6302d89d3546bb646830e2",
+  "commit_hash": "062017f990bfa32aaf6302d89d3546bb646830e2",
+  "build_date": "2026-12-30T10:57:34.507Z",
   "app_version": "1.0.0",
   "required_schema_version": 27,
   "assets": {
-    "ActivityReportsPage-UrkgSxTE.js": "9256af911e4a26da7a43f6f4941823579b72d263a263811e5d4db49dfe6599aa",
-    "ExecutiveEmployeeDetailPage-A0TpPkRx.js": "d241aec0ba9f5635a8b17621847848feed82f86c6d10a4694866329c9600c63c",
-    "ManagerReportsPage-BoYwVL3R.js": "d8a997a1e2d4fc3a787eca14f85db8173d3c22fd4308092377c5af87fc511520",
-    "TrackingExplorerModal-DE4FVfX7.js": "10fa9567c207b50b426937b35cc4832a066d9841c81d9e22ae09fb92cf34c4cd",
-    "executiveFormat-CIKs03JW.js": "51cb83da9a0b34c6335a810a04ea10419845e1f49269ee442dcf5b10ce5c2af6",
-    "index-By-Q-RQs.js": "1361cf796458b849317818c8e3f63bf9ed413e0c3fea333068f0d6c02e30f471",
-    "index-CPlVPnNT.css": "5631e91c790fa622a8eaa92a7d9ee96e580b5ae97efccff1f83d1bf0223cc567",
-    "index-DCVVD-WW.js": "ebe24867801f1939b349f71af91ac110e535d382f0531e7edf3be670ad0d1158",
-    "pdfExporter-CDp2oIHk.js": "3c8fbd63a7e12f4b6c822e70981e67405fa224461f3a641bf0d2215c15b3f106",
-    "tracking-service-Grx7wLba.js": "fea529df507e3538b86857dc0009be8f9a3e2897bc1911122de9c526c113a188",
+    "ActivityReportsPage-6NLFynPr.js": "c9cd30a51ab565680e2e7071b017d31d185a2237950ff9fa0985ddd73e5d7ab3",
+    "ManagerReportsPage-CqGayaBO.js": "e0541b2d826bc1d1e3351fb8a339b3b8dd1e1fdfefe0ba0d163ecdba8fe4ed89",
+    "TrackingExplorerModal-BE2uCCvo.js": "b3d07f7077bd4a9e239187e18367472164956c92145c52c0215b58e458d301a9",
+    "index-DEdI_XMD.css": "eef557def0520af7a3f832034e530439f3228924350b5839266d24e35af5ef5e",
+    "index-DuAtA9lF.js": "9fb4579664297dba62581cf1b4f3e9c58c48e39dbf851159639a39ee3462d83a",
+    "tracking-service-c10qupcZ.js": "b7d21eeb3f6e1138b0e805b748367cb0743177a1b4e6f34e169a8678088eb98e",
     "tracking-service.web-C6FsSjHz.js": "4f9f2f1b09af90275e345fe112759fcac040e82de91ee975b18cd05ffd98375a"
   }
 }
