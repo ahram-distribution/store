@@ -1,17 +1,17 @@
 {
-  "build_id": "21fa6da561552791bf39718d6ad2b96588ea16ff",
-  "commit_hash": "21fa6da561552791bf39718d6ad2b96588ea16ff",
-  "build_date": "2026-12-31T09:14:32.938Z",
+  "build_id": "cf2dc51abbde595206638b95ad28b8ca731a15fc",
+  "commit_hash": "cf2dc51abbde595206638b95ad28b8ca731a15fc",
+  "build_date": "2027-01-02T10:13:45.490Z",
   "app_version": "1.0.0",
   "required_schema_version": 7,
   "assets": {
-    "ActivityReportsPage-CPQFK3GM.js": "65e1c82f39113c4e3de20edfcd6faafc5033b286e4d9ff166be1112f6af76bc0",
-    "ManagerReportsPage-a9OVOczu.js": "6f146be3f9597c2859044d925ddbbae0e0b5d3b14ad637ced81c955f7cfbafd8",
-    "TrackingExplorerModal-UsNRTesT.js": "5940ebfac0f78d0b264d47b5827c1a49b8016a8c7dcabf09df6ed2e736665e7d",
-    "index-CQICJu2s.js": "94d6eac1200cda99cf0f0e6e385473ab42e6f17a2bde5c631b969e043b03048a",
-    "index-CtlYl9AV.css": "45e451755054392424c9cd19dcc608b1ecaf1aa27118ef03a7a57dbdf14ceb9e",
+    "ActivityReportsPage-D15z83XW.js": "bdd7a3db6ca0c0a328a150d271965ce8fac3ccc284b4cec6209e34b7ebbd2033",
+    "ManagerReportsPage-IX7y0nyC.js": "39feab434c12c1e021e8cbc5c1e6210d17ff00fd5d61ff1e16234f2000482b59",
+    "TrackingExplorerModal-d07OoCRu.js": "496afa7c7e61f2b2f695b1f8c8dabcf387ebe2f5983d5b9bf9920e72ebce5963",
+    "index-Bi6ZLTqN.css": "3100a055f277a98e3d432d4b9521093c91246b605823c747a8b434bd1172497a",
+    "index-W5zn7XaU.js": "38a724659060345426ca0dafc81442ba3408f3e716f8c161a4892f0f898877ca",
     "productImportTemplate.worker-7mw6aSRl.js": "ad6c81ea1fe9299a1c17fd0d9fd16b1ea5f2c051db6dc71dc81e913d0fbee42d",
-    "tracking-service-DwtUK4CC.js": "0f36688ce357858c65989107d26b134694b71c99e60574b8bebcc0bbdcc4abaf",
+    "tracking-service-BHZKo7xh.js": "572fbc4b309dbf73a68192d7b70061eef6fbd7a058bc5392798d0c44d5c5c5d0",
     "tracking-service.web-C6FsSjHz.js": "4f9f2f1b09af90275e345fe112759fcac040e82de91ee975b18cd05ffd98375a"
   }
 }
